@@ -1,0 +1,14 @@
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\bin\Debug\net9.0\MinhaInterface.exe
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\bin\Debug\net9.0\MinhaInterface.deps.json
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\bin\Debug\net9.0\MinhaInterface.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\bin\Debug\net9.0\MinhaInterface.dll
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\bin\Debug\net9.0\MinhaInterface.pdb
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.dll
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\refint\MinhaInterface.dll
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.pdb
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\MinhaInterface.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Interface\MinhaInterface\obj\Debug\net9.0\ref\MinhaInterface.dll

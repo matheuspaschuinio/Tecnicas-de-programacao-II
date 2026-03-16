@@ -1,0 +1,14 @@
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\bin\Debug\net9.0\Orientacao_objetos.exe
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\bin\Debug\net9.0\Orientacao_objetos.deps.json
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\bin\Debug\net9.0\Orientacao_objetos.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\bin\Debug\net9.0\Orientacao_objetos.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\bin\Debug\net9.0\Orientacao_objetos.pdb
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\refint\Orientacao_objetos.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.pdb
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\Orientacao_objetos.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Orientacao_objetos\obj\Debug\net9.0\ref\Orientacao_objetos.dll

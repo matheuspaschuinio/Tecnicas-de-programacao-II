@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Associacao/Associacao.csproj" />
+  <Project Path="Composicao/Composicao.csproj" Id="35263455-987d-4e33-ba4f-ce4900df2543" />
+  <Project Path="Orientacao_objetos/Orientacao_objetos.csproj" />
+</Solution>

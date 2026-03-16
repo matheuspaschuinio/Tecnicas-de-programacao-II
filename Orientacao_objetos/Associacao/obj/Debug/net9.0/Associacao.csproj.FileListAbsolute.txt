@@ -1,0 +1,14 @@
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\bin\Debug\net9.0\Associacao.exe
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\bin\Debug\net9.0\Associacao.deps.json
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\bin\Debug\net9.0\Associacao.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\bin\Debug\net9.0\Associacao.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\bin\Debug\net9.0\Associacao.pdb
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\refint\Associacao.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.pdb
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\Associacao.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Associacao\obj\Debug\net9.0\ref\Associacao.dll

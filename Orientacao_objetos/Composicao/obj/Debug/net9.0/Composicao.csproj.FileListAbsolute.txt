@@ -1,0 +1,14 @@
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\bin\Debug\net9.0\Composicao.exe
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\bin\Debug\net9.0\Composicao.deps.json
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\bin\Debug\net9.0\Composicao.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\bin\Debug\net9.0\Composicao.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\bin\Debug\net9.0\Composicao.pdb
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\refint\Composicao.dll
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.pdb
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\Composicao.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Orientacao_objetos\Composicao\obj\Debug\net9.0\ref\Composicao.dll

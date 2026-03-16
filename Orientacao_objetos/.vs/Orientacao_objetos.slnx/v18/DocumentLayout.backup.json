@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35263455-987D-4E33-BA4F-CE4900DF2543}|Composicao\\Composicao.csproj|c:\\programacao\\tecnicas_programacao_ii\\orientacao_objetos\\composicao\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35263455-987D-4E33-BA4F-CE4900DF2543}|Composicao\\Composicao.csproj|solutionrelative:composicao\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35263455-987D-4E33-BA4F-CE4900DF2543}|Composicao\\Composicao.csproj|c:\\programacao\\tecnicas_programacao_ii\\orientacao_objetos\\composicao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35263455-987D-4E33-BA4F-CE4900DF2543}|Composicao\\Composicao.csproj|solutionrelative:composicao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F20704C-6730-CAA1-91A2-038B9AD82348}|Associacao\\Associacao.csproj|c:\\programacao\\tecnicas_programacao_ii\\orientacao_objetos\\associacao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F20704C-6730-CAA1-91A2-038B9AD82348}|Associacao\\Associacao.csproj|solutionrelative:associacao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\Composicao\\Pessoa.cs",
+              "RelativeDocumentMoniker": "Composicao\\Pessoa.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\Composicao\\Pessoa.cs",
+              "RelativeToolTip": "Composicao\\Pessoa.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAwwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:51:07.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\Composicao\\Program.cs",
+              "RelativeDocumentMoniker": "Composicao\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\Composicao\\Program.cs",
+              "RelativeToolTip": "Composicao\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:49:23.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\Associacao\\Program.cs",
+              "RelativeDocumentMoniker": "Associacao\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Orientacao_objetos\\Associacao\\Program.cs",
+              "RelativeToolTip": "Associacao\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T13:51:14.768Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
