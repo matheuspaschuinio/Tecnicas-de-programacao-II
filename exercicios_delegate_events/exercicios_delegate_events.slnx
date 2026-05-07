@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="exercicio1/exercicio1.csproj" />
+  <Project Path="exercicio2/exercicio2.csproj" />
+  <Project Path="exercicio3/exercicio3.csproj" Id="fcda4c92-d137-4e97-8e53-e7374afb77df" />
+  <Project Path="exercicio4/exercicio4.csproj" Id="beb4b33e-0d8f-4e21-9839-d89529c8bbec" />
+</Solution>

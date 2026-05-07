@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3F8BD85-37DC-4378-9919-42265E7EEBAE}|exercicio1\\exercicio1.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_matheus_paschuinio\\exercicio1\\centraldemultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3F8BD85-37DC-4378-9919-42265E7EEBAE}|exercicio1\\exercicio1.csproj|solutionrelative:exercicio1\\centraldemultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3F8BD85-37DC-4378-9919-42265E7EEBAE}|exercicio1\\exercicio1.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_matheus_paschuinio\\exercicio1\\multa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3F8BD85-37DC-4378-9919-42265E7EEBAE}|exercicio1\\exercicio1.csproj|solutionrelative:exercicio1\\multa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3F8BD85-37DC-4378-9919-42265E7EEBAE}|exercicio1\\exercicio1.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_matheus_paschuinio\\exercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3F8BD85-37DC-4378-9919-42265E7EEBAE}|exercicio1\\exercicio1.csproj|solutionrelative:exercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CentralDeMultas.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\exercicio1\\CentralDeMultas.cs",
+              "RelativeDocumentMoniker": "exercicio1\\CentralDeMultas.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\exercicio1\\CentralDeMultas.cs",
+              "RelativeToolTip": "exercicio1\\CentralDeMultas.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:04:05.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Multa.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\exercicio1\\Multa.cs",
+              "RelativeDocumentMoniker": "exercicio1\\Multa.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\exercicio1\\Multa.cs",
+              "RelativeToolTip": "exercicio1\\Multa.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:58:50.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\exercicio1\\Program.cs",
+              "RelativeDocumentMoniker": "exercicio1\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\exercicios_preparatorios_Matheus_Paschuinio\\exercicio1\\Program.cs",
+              "RelativeToolTip": "exercicio1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:57:08.17Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

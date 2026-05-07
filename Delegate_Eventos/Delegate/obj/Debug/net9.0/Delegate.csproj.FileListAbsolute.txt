@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\bin\Debug\net9.0\Delegate.exe
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\bin\Debug\net9.0\Delegate.deps.json
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\bin\Debug\net9.0\Delegate.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\bin\Debug\net9.0\Delegate.dll
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\bin\Debug\net9.0\Delegate.pdb
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.dll
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\refint\Delegate.dll
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.pdb
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\Delegate.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\Delegate\obj\Debug\net9.0\ref\Delegate.dll

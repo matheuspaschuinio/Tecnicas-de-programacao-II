@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A9144A63-09CE-45C1-B258-4E1FA0D95C7D}|MinhaInterface\\MinhaInterface.csproj|c:\\programacao\\tecnicas_programacao_ii\\interface\\minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A9144A63-09CE-45C1-B258-4E1FA0D95C7D}|MinhaInterface\\MinhaInterface.csproj|solutionrelative:minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A8CF35D3-3E44-4D51-667A-725C8823DB75}|MinhaInterface\\MinhaInterface.csproj|c:\\programacao\\tecnicas_programacao_ii\\interface\\minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CF35D3-3E44-4D51-667A-725C8823DB75}|MinhaInterface\\MinhaInterface.csproj|solutionrelative:minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "MinhaInterface\\Program.cs",
               "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\MinhaInterface\\Program.cs",
               "RelativeToolTip": "MinhaInterface\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T13:45:36.176Z",
               "EditorCaption": ""

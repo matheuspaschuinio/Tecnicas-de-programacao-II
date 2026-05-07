@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\bin\Debug\net9.0\EventHandle_com_argumentos.exe
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\bin\Debug\net9.0\EventHandle_com_argumentos.deps.json
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\bin\Debug\net9.0\EventHandle_com_argumentos.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\bin\Debug\net9.0\EventHandle_com_argumentos.dll
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\bin\Debug\net9.0\EventHandle_com_argumentos.pdb
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.dll
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\refint\EventHandle_com_argumentos.dll
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.pdb
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\EventHandle_com_argumentos.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Delegate_Eventos\EventHandle_com_argumentos\obj\Debug\net9.0\ref\EventHandle_com_argumentos.dll

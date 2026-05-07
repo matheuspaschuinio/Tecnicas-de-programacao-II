@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|c:\\programacao\\tecnicas_programacao_ii\\mediator1\\mediator1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|solutionrelative:mediator1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|c:\\programacao\\tecnicas_programacao_ii\\mediator1\\mediator1\\concreteuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|solutionrelative:mediator1\\concreteuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|c:\\programacao\\tecnicas_programacao_ii\\mediator1\\mediator1\\concretefacebookgroupmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|solutionrelative:mediator1\\concretefacebookgroupmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|c:\\programacao\\tecnicas_programacao_ii\\mediator1\\mediator1\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|solutionrelative:mediator1\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|c:\\programacao\\tecnicas_programacao_ii\\mediator1\\mediator1\\facebookgroupmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB2B1933-FBBA-2290-077D-63138BF72DBC}|Mediator1\\Mediator1.csproj|solutionrelative:mediator1\\facebookgroupmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConcreteFacebookGroupMediator.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\ConcreteFacebookGroupMediator.cs",
+              "RelativeDocumentMoniker": "Mediator1\\ConcreteFacebookGroupMediator.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\ConcreteFacebookGroupMediator.cs",
+              "RelativeToolTip": "Mediator1\\ConcreteFacebookGroupMediator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T21:13:01.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConcreteUser.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\ConcreteUser.cs",
+              "RelativeDocumentMoniker": "Mediator1\\ConcreteUser.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\ConcreteUser.cs",
+              "RelativeToolTip": "Mediator1\\ConcreteUser.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T21:12:14.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FacebookGroupMediator.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\FacebookGroupMediator.cs",
+              "RelativeDocumentMoniker": "Mediator1\\FacebookGroupMediator.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\FacebookGroupMediator.cs",
+              "RelativeToolTip": "Mediator1\\FacebookGroupMediator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T21:11:16.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\User.cs",
+              "RelativeDocumentMoniker": "Mediator1\\User.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\User.cs",
+              "RelativeToolTip": "Mediator1\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T21:10:20.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\Program.cs",
+              "RelativeDocumentMoniker": "Mediator1\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Mediator1\\Mediator1\\Program.cs",
+              "RelativeToolTip": "Mediator1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T21:09:44.004Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

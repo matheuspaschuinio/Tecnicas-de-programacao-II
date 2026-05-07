@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\bin\Debug\net9.0\exercicio2.exe
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\bin\Debug\net9.0\exercicio2.deps.json
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\bin\Debug\net9.0\exercicio2.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\bin\Debug\net9.0\exercicio2.dll
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\bin\Debug\net9.0\exercicio2.pdb
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.dll
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\refint\exercicio2.dll
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.pdb
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\exercicio2.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\exercicios_delegate_events\exercicio2\obj\Debug\net9.0\ref\exercicio2.dll

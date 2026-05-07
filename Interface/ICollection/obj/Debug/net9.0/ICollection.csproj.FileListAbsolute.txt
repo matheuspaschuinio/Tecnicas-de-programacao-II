@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\bin\Debug\net9.0\ICollection.exe
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\bin\Debug\net9.0\ICollection.deps.json
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\bin\Debug\net9.0\ICollection.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\bin\Debug\net9.0\ICollection.dll
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\bin\Debug\net9.0\ICollection.pdb
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.dll
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\refint\ICollection.dll
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.pdb
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ICollection.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Interface\ICollection\obj\Debug\net9.0\ref\ICollection.dll

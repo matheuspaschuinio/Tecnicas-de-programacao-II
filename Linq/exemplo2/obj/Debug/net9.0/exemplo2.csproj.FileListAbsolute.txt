@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\bin\Debug\net9.0\exemplo2.exe
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\bin\Debug\net9.0\exemplo2.deps.json
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\bin\Debug\net9.0\exemplo2.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\bin\Debug\net9.0\exemplo2.dll
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\bin\Debug\net9.0\exemplo2.pdb
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.dll
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\refint\exemplo2.dll
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.pdb
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\exemplo2.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Linq\exemplo2\obj\Debug\net9.0\ref\exemplo2.dll

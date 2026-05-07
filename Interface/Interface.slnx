@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="ICollection/ICollection.csproj" Id="a8153c5c-7400-4f85-8a17-a137fbe4caac" />
+  <Project Path="IEnumerable/IEnumerable.csproj" Id="3d8468c4-e1b5-4cbd-88c3-768937cbb9b2" />
   <Project Path="MinhaInterface/MinhaInterface.csproj" />
 </Solution>

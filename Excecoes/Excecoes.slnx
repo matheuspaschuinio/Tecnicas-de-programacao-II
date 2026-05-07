@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Personalizada/Personalizada.csproj" />
+  <Project Path="Throw/Throw.csproj" />
+  <Project Path="Try_Catch_Finally/Try_Catch_Finally.csproj" />
+</Solution>

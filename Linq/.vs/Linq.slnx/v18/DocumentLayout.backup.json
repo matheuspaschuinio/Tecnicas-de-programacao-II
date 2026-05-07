@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FCBCD7-DA1C-9BFF-6C8F-88EED9938D79}|exemplo3\\exemplo3.csproj|c:\\programacao\\tecnicas_programacao_ii\\linq\\exemplo3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FCBCD7-DA1C-9BFF-6C8F-88EED9938D79}|exemplo3\\exemplo3.csproj|solutionrelative:exemplo3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7716AE-683F-94E9-F8E3-A2662E256F45}|exemplo2\\exemplo2.csproj|c:\\programacao\\tecnicas_programacao_ii\\linq\\exemplo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7716AE-683F-94E9-F8E3-A2662E256F45}|exemplo2\\exemplo2.csproj|solutionrelative:exemplo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B666E18-E560-67F7-C52E-D44F55A287E7}|exemplo1\\exemplo1.csproj|c:\\programacao\\tecnicas_programacao_ii\\linq\\exemplo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B666E18-E560-67F7-C52E-D44F55A287E7}|exemplo1\\exemplo1.csproj|solutionrelative:exemplo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\exemplo3\\Program.cs",
+              "RelativeDocumentMoniker": "exemplo3\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\exemplo3\\Program.cs",
+              "RelativeToolTip": "exemplo3\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAGYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:18:23.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\exemplo2\\Program.cs",
+              "RelativeDocumentMoniker": "exemplo2\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\exemplo2\\Program.cs",
+              "RelativeToolTip": "exemplo2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:11:01.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\exemplo1\\Program.cs",
+              "RelativeDocumentMoniker": "exemplo1\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Linq\\exemplo1\\Program.cs",
+              "RelativeToolTip": "exemplo1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:59:17.107Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\bin\Debug\net9.0\Personalizada.exe
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\bin\Debug\net9.0\Personalizada.deps.json
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\bin\Debug\net9.0\Personalizada.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\bin\Debug\net9.0\Personalizada.dll
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\bin\Debug\net9.0\Personalizada.pdb
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.dll
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\refint\Personalizada.dll
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.pdb
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\Personalizada.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\Excecoes\Personalizada\obj\Debug\net9.0\ref\Personalizada.dll

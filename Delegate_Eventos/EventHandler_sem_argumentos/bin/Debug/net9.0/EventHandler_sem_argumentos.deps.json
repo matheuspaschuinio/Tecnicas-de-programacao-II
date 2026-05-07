@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EventHandler_sem_argumentos/1.0.0": {
+        "runtime": {
+          "EventHandler_sem_argumentos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EventHandler_sem_argumentos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

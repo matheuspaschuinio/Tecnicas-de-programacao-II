@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MinhaInterface")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac2f0836d28ff269f79c92ddf62cefc9408a8a20")]
 [assembly: System.Reflection.AssemblyProductAttribute("MinhaInterface")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MinhaInterface")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

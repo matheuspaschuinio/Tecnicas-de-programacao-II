@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A9144A63-09CE-45C1-B258-4E1FA0D95C7D}|MinhaInterface\\MinhaInterface.csproj|c:\\programacao\\tecnicas_programacao_ii\\interface\\minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A9144A63-09CE-45C1-B258-4E1FA0D95C7D}|MinhaInterface\\MinhaInterface.csproj|solutionrelative:minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A8153C5C-7400-4F85-8A17-A137FBE4CAAC}|ICollection\\ICollection.csproj|c:\\programacao\\tecnicas_programacao_ii\\interface\\icollection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8153C5C-7400-4F85-8A17-A137FBE4CAAC}|ICollection\\ICollection.csproj|solutionrelative:icollection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8468C4-E1B5-4CBD-88C3-768937CBB9B2}|IEnumerable\\IEnumerable.csproj|c:\\programacao\\tecnicas_programacao_ii\\interface\\ienumerable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8468C4-E1B5-4CBD-88C3-768937CBB9B2}|IEnumerable\\IEnumerable.csproj|solutionrelative:ienumerable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CF35D3-3E44-4D51-667A-725C8823DB75}|MinhaInterface\\MinhaInterface.csproj|c:\\programacao\\tecnicas_programacao_ii\\interface\\minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CF35D3-3E44-4D51-667A-725C8823DB75}|MinhaInterface\\MinhaInterface.csproj|solutionrelative:minhainterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,11 +28,37 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\ICollection\\Program.cs",
+              "RelativeDocumentMoniker": "ICollection\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\ICollection\\Program.cs",
+              "RelativeToolTip": "ICollection\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T11:12:04.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\IEnumerable\\Program.cs",
+              "RelativeDocumentMoniker": "IEnumerable\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\IEnumerable\\Program.cs",
+              "RelativeToolTip": "IEnumerable\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T11:00:46.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\MinhaInterface\\Program.cs",
               "RelativeDocumentMoniker": "MinhaInterface\\Program.cs",
               "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Interface\\MinhaInterface\\Program.cs",
               "RelativeToolTip": "MinhaInterface\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T13:45:36.176Z",
               "EditorCaption": ""

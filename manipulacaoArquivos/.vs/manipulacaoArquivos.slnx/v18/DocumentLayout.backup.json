@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CF1EF8-0F6A-9D4A-9D97-863F6AAD90B7}|serializacao_desserializacao_arquivo\\serializacao_desserializacao_arquivo.csproj|c:\\programacao\\tecnicas_programacao_ii\\manipulacaoarquivos\\serializacao_desserializacao_arquivo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CF1EF8-0F6A-9D4A-9D97-863F6AAD90B7}|serializacao_desserializacao_arquivo\\serializacao_desserializacao_arquivo.csproj|solutionrelative:serializacao_desserializacao_arquivo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A915778A-A2CF-8986-DEAE-8E9F3D3A6814}|serializacao_desserializacao\\serializacao_desserializacao.csproj|c:\\programacao\\tecnicas_programacao_ii\\manipulacaoarquivos\\serializacao_desserializacao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A915778A-A2CF-8986-DEAE-8E9F3D3A6814}|serializacao_desserializacao\\serializacao_desserializacao.csproj|solutionrelative:serializacao_desserializacao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C744D30A-3037-7F98-4A05-79A6CCD5886E}|ArquivoTxt\\ArquivoTxt.csproj|c:\\programacao\\tecnicas_programacao_ii\\manipulacaoarquivos\\arquivotxt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C744D30A-3037-7F98-4A05-79A6CCD5886E}|ArquivoTxt\\ArquivoTxt.csproj|solutionrelative:arquivotxt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\serializacao_desserializacao_arquivo\\Program.cs",
+              "RelativeDocumentMoniker": "serializacao_desserializacao_arquivo\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\serializacao_desserializacao_arquivo\\Program.cs",
+              "RelativeToolTip": "serializacao_desserializacao_arquivo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:37:09.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\serializacao_desserializacao\\Program.cs",
+              "RelativeDocumentMoniker": "serializacao_desserializacao\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\serializacao_desserializacao\\Program.cs",
+              "RelativeToolTip": "serializacao_desserializacao\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:19:49.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\ArquivoTxt\\Program.cs",
+              "RelativeDocumentMoniker": "ArquivoTxt\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\manipulacaoArquivos\\ArquivoTxt\\Program.cs",
+              "RelativeToolTip": "ArquivoTxt\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:08:14.645Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

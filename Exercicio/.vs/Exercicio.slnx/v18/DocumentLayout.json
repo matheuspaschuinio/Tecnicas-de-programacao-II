@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicio\\exercicio\\equipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|solutionrelative:exercicio\\equipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicio\\exercicio\\maquina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|solutionrelative:exercicio\\maquina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicio\\exercicio\\operador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|solutionrelative:exercicio\\operador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicio\\exercicio\\fabrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|solutionrelative:exercicio\\fabrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|c:\\programacao\\tecnicas_programacao_ii\\exercicio\\exercicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCDA5646-FE4F-4B00-830F-8BBA286DB523}|Exercicio\\Exercicio.csproj|solutionrelative:exercicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Equipamento.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Equipamento.cs",
+              "RelativeDocumentMoniker": "Exercicio\\Equipamento.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Equipamento.cs",
+              "RelativeToolTip": "Exercicio\\Equipamento.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:10:10.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Operador.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Operador.cs",
+              "RelativeDocumentMoniker": "Exercicio\\Operador.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Operador.cs",
+              "RelativeToolTip": "Exercicio\\Operador.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:09:29.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fabrica.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Fabrica.cs",
+              "RelativeDocumentMoniker": "Exercicio\\Fabrica.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Fabrica.cs",
+              "RelativeToolTip": "Exercicio\\Fabrica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:09:00.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Maquina.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Maquina.cs",
+              "RelativeDocumentMoniker": "Exercicio\\Maquina.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Maquina.cs",
+              "RelativeToolTip": "Exercicio\\Maquina.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:08:41.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Program.cs",
+              "RelativeDocumentMoniker": "Exercicio\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Exercicio\\Exercicio\\Program.cs",
+              "RelativeToolTip": "Exercicio\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:42:33.984Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

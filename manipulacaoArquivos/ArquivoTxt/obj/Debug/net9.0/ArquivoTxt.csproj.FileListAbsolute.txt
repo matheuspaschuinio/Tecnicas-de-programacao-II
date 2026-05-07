@@ -1,0 +1,15 @@
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\bin\Debug\net9.0\ArquivoTxt.exe
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\bin\Debug\net9.0\ArquivoTxt.deps.json
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\bin\Debug\net9.0\ArquivoTxt.runtimeconfig.json
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\bin\Debug\net9.0\ArquivoTxt.dll
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\bin\Debug\net9.0\ArquivoTxt.pdb
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.GeneratedMSBuildEditorConfig.editorconfig
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.AssemblyInfoInputs.cache
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.AssemblyInfo.cs
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.csproj.CoreCompileInputs.cache
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.sourcelink.json
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.dll
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\refint\ArquivoTxt.dll
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.pdb
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ArquivoTxt.genruntimeconfig.cache
+C:\programacao\tecnicas_programacao_ii\manipulacaoArquivos\ArquivoTxt\obj\Debug\net9.0\ref\ArquivoTxt.dll

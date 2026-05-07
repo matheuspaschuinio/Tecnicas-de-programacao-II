@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4489F2D8-C0F7-06B0-9CCE-A779A6A28E18}|Eventos\\Eventos.csproj|c:\\programacao\\tecnicas_programacao_ii\\delegate_eventos\\eventos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4489F2D8-C0F7-06B0-9CCE-A779A6A28E18}|Eventos\\Eventos.csproj|solutionrelative:eventos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EAC5AA-2275-C49A-406B-24663DFA17CF}|Delegate\\Delegate.csproj|c:\\programacao\\tecnicas_programacao_ii\\delegate_eventos\\delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26EAC5AA-2275-C49A-406B-24663DFA17CF}|Delegate\\Delegate.csproj|solutionrelative:delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D9473F1-E1CB-7853-AE14-63CE549AC2B3}|EventHandler_sem_argumentos\\EventHandler_sem_argumentos.csproj|c:\\programacao\\tecnicas_programacao_ii\\delegate_eventos\\eventhandler_sem_argumentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D9473F1-E1CB-7853-AE14-63CE549AC2B3}|EventHandler_sem_argumentos\\EventHandler_sem_argumentos.csproj|solutionrelative:eventhandler_sem_argumentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\EventHandler_sem_argumentos\\Program.cs",
+              "RelativeDocumentMoniker": "EventHandler_sem_argumentos\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\EventHandler_sem_argumentos\\Program.cs",
+              "RelativeToolTip": "EventHandler_sem_argumentos\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T12:36:00.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\Eventos\\Program.cs",
+              "RelativeDocumentMoniker": "Eventos\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\Eventos\\Program.cs",
+              "RelativeToolTip": "Eventos\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:34:25.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\Delegate\\Program.cs",
+              "RelativeDocumentMoniker": "Delegate\\Program.cs",
+              "ToolTip": "C:\\programacao\\tecnicas_programacao_ii\\Delegate_Eventos\\Delegate\\Program.cs",
+              "RelativeToolTip": "Delegate\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:20:30.696Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
